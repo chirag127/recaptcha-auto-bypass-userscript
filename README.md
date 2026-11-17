@@ -6,7 +6,7 @@ Ticks reCAPTCHA v2 checkboxes and calls `grecaptcha.execute()` for v3 / invisibl
 
 ## Install
 
-[Click here to install in ScriptCat](https://raw.githubusercontent.com/chirag127/userscripts/main/scripts/recaptcha-auto-bypass/recaptcha-auto-bypass.user.js)
+[Click here to install in ScriptCat](https://raw.githubusercontent.com/chirag127/recaptcha-auto-bypass-userscript/main/recaptcha-auto-bypass.user.js)
 
 ## How it works
 

@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name         reCAPTCHA v2 Auto-Bypass
-// @namespace    https://github.com/chirag127/userscripts
+// @namespace    https://github.com/chirag127/recaptcha-auto-bypass-userscript
 // @version      1.0.0
 // @description  Ticks reCAPTCHA v2 checkboxes and fires grecaptcha.execute() for v3/invisible, with fake-trusted pointer events inside the anchor frame. ScriptCat switches, on by default, no solver API.
 // @author       chirag127
@@ -14,10 +14,10 @@
 // @grant        GM_log
 // @grant        CAT_registerMenuInput
 // @license      MIT
-// @homepageURL  https://github.com/chirag127/userscripts/tree/main/scripts/recaptcha-auto-bypass
-// @supportURL   https://github.com/chirag127/userscripts/issues
-// @updateURL    https://raw.githubusercontent.com/chirag127/userscripts/main/scripts/recaptcha-auto-bypass/recaptcha-auto-bypass.user.js
-// @downloadURL  https://raw.githubusercontent.com/chirag127/userscripts/main/scripts/recaptcha-auto-bypass/recaptcha-auto-bypass.user.js
+// @homepageURL  https://github.com/chirag127/recaptcha-auto-bypass-userscript
+// @supportURL   https://github.com/chirag127/recaptcha-auto-bypass-userscript/issues
+// @updateURL    https://raw.githubusercontent.com/chirag127/recaptcha-auto-bypass-userscript/main/recaptcha-auto-bypass.user.js
+// @downloadURL  https://raw.githubusercontent.com/chirag127/recaptcha-auto-bypass-userscript/main/recaptcha-auto-bypass.user.js
 // ==/UserScript==
 
 (() => {
