@@ -1,3 +1,5 @@
+> Maintained in [chirag127/recaptcha-auto-bypass-userscript](https://github.com/chirag127/recaptcha-auto-bypass-userscript). [Install](https://raw.githubusercontent.com/chirag127/recaptcha-auto-bypass-userscript/main/recaptcha-auto-bypass.user.js) · [Catalog](https://chirag127.github.io/userscripts/)
+
 # recaptcha-auto-bypass
 
 [⭐ Star this repo ⭐](https://github.com/chirag127/userscripts)
